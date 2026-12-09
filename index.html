@@ -334,6 +334,13 @@ details[open] summary .mais{background:rgba(216,195,165,.12)}
 summary{font-weight:400;font-size:18px}
 footer{background:#040c0a;border-top:1px solid var(--borda)}
 .notif{top:auto;bottom:-26px;left:-48px}@media (max-width:520px){.notif{left:0}.hero .wrap{padding-bottom:12px}}
+section{padding-block:clamp(52px,7vw,84px)}
+#achado .cards3{align-items:start;margin-top:36px}
+details.mais-info{border:0;border-top:1px solid var(--borda);margin-top:6px}
+details.mais-info summary{display:block;font:500 14px var(--sans);color:var(--areia);padding:14px 0 2px;min-height:44px}
+details.mais-info summary::after{content:" +"}details.mais-info[open] summary::after{content:" −"}
+details.mais-info p{margin:8px 0 10px;font-size:14px}
+.plano{margin-top:32px}.linha-tempo{margin-top:36px}
 </style>
 </head>
 <body>
@@ -349,9 +356,9 @@ footer{background:#040c0a;border-top:1px solid var(--borda)}
   <div class="wrap">
     <a class="marca" href="#inicio" aria-label="Vittas.co, início">VITTAS<b>.CO</b></a>
     <nav aria-label="Principal">
-      <a href="#como">Como funciona</a>
+      <a href="#achado">Serviços</a>
       <a href="#plano">O que está incluso</a>
-      <a href="#achado">Ser achado</a>
+      <a href="#como">Como funciona</a>
       <a href="#duvidas">Dúvidas</a>
       <a class="btn btn-cobre" href="#contato"><svg aria-hidden="true"><use href="#zap"/></svg><span class="so-pc">Falar com a Vittas</span><span class="so-cel">WhatsApp</span></a>
     </nav>
@@ -402,28 +409,17 @@ footer{background:#040c0a;border-top:1px solid var(--borda)}
   </div>
 </div>
 
-<section>
+<section id="achado">
   <div class="wrap">
-    <p class="olho rev">O desafio</p>
-    <h2 class="rev d1">Seu cliente está procurando. <em>Ele está encontrando você?</em></h2>
+    <p class="olho rev">3 serviços para ir além do anúncio</p>
+    <h2 class="rev d1">Seja encontrado no Google <em>e nas IAs.</em></h2>
     <div class="cards3">
-      <article class="dor rev"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M3 17l5-5 4 4 8-8"/><path d="M14 8h6v6"/></svg></div><h3>Depender de indicação</h3><p>Tem mês que entra cliente e tem mês que não. Fica difícil planejar a equipe, a agenda e o caixa.</p></article>
-      <article class="dor rev d1"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10Z"/></svg></div><h3>Impulsionar e torcer</h3><p>O botão "turbinar" traz curtidas, mas raramente traz quem quer contratar o serviço.</p></article>
-      <article class="dor rev d2"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg></div><h3>Concorrente aparecendo</h3><p>Quem anuncia direito aparece primeiro para o cliente da sua região, na hora em que ele precisa.</p></article>
+      <article class="dor rev"><span class="sigla">SEO</span><h3>Ser achado no Google</h3><p>Sua empresa aparecendo quando o cliente pesquisa no Google.</p><details class="mais-info"><summary>Como funciona</summary><p><b>O que é:</b> o trabalho para o Google entender o que a sua empresa faz e em quais cidades atende, e mostrar o seu site e a sua ficha quando alguém pesquisa.</p><p><b>Como fazemos:</b> conferimos o seu site e a sua ficha, escolhemos as buscas que o seu cliente faz de verdade e organizamos as páginas e os textos em volta delas.</p><p class="ganho"><b>Você ganha:</b> mais chances de o cliente da sua região encontrar você sem depender só do anúncio.</p></details></article>
+      <article class="dor rev d1"><span class="sigla">AEO</span><h3>Ser a resposta</h3><p>Seu site respondendo a pergunta do cliente, no alto da busca.</p><details class="mais-info"><summary>Como funciona</summary><p><b>O que é:</b> deixar o seu site pronto para responder a pergunta do cliente de forma direta, no destaque do alto da busca e nas respostas por voz.</p><p><b>Como fazemos:</b> escrevemos as perguntas que os seus clientes mais fazem, com respostas curtas e claras, e marcamos isso no código do site para o Google entender.</p><p class="ganho"><b>Você ganha:</b> mais chances de ser a resposta que o cliente lê primeiro, e menos dúvida na hora de chamar no WhatsApp.</p></details></article>
+      <article class="dor rev d2"><span class="sigla">GEO</span><h3>Ser citado pelas IAs</h3><p>Sua empresa sendo citada pelo ChatGPT e pelo Gemini.</p><details class="mais-info"><summary>Como funciona</summary><p><b>O que é:</b> ajudar ChatGPT, Gemini e a resposta em texto do Google a conhecer e citar a sua empresa quando alguém pergunta quem faz o serviço na região.</p><p><b>Como fazemos:</b> deixamos nome, telefone, cidades e serviços iguais em todos os lugares, cuidamos das avaliações e da ficha do Google e, todo mês, perguntamos às IAs o que elas respondem sobre o seu tipo de negócio.</p><p class="ganho"><b>Você ganha:</b> mais chances de ser lembrado quando o cliente pergunta a uma IA, e um relatório simples mostrando se a sua empresa apareceu ou não.</p></details></article>
     </div>
-  </div>
-</section>
-
-<section class="dark" id="como">
-  <div class="wrap">
-    <p class="olho rev">A solução</p>
-    <h2 class="rev d1">Anúncios feitos para gerar <em>contato</em>, não só curtida.</h2>
-    <p class="lead rev d2">Do anúncio à conversa no WhatsApp, cada parte é pensada para a pessoa certa chamar você.</p>
-    <div class="fluxo">
-      <div class="passo-f rev"><span class="n">01</span><h3>Público certo</h3><p>Anúncio para quem mora na sua região e tem perfil de cliente.</p><span class="seta" aria-hidden="true"><svg><use href="#seta"/></svg></span></div>
-      <div class="passo-f rev d1"><span class="n">02</span><h3>Mensagem certa</h3><p>Textos e chamadas pensados para a pessoa tocar no botão e chamar no WhatsApp.</p><span class="seta" aria-hidden="true"><svg><use href="#seta"/></svg></span></div>
-      <div class="passo-f rev d2"><span class="n">03</span><h3>Ajuste constante</h3><p>A gente acompanha os números e muda o que não está funcionando, toda semana.</p></div>
-    </div>
+    <p class="aviso-achado rev">Ninguém garante o 1º lugar. A Vittas trabalha para aumentar as suas chances e mostra todo mês o que mudou.</p>
+    <div class="acoes rev"><a class="btn btn-verde" href="#contato">Quero saber como fica para o meu negócio<svg aria-hidden="true"><use href="#seta"/></svg></a></div>
   </div>
 </section>
 
@@ -456,10 +452,11 @@ footer{background:#040c0a;border-top:1px solid var(--borda)}
         <p class="nota">Usamos as fotos e os vídeos que a sua empresa já tem.</p>
       </div>
     </div>
+    <p class="aviso-achado rev">Quando quiser crescer mais, a Vittas também faz social media e consultoria comercial.</p>
   </div>
 </section>
 
-<section class="sand" style="background:var(--off-2)">
+<section id="como">
   <div class="wrap">
     <p class="olho rev">Como funciona</p>
     <h2 class="rev d1">Do <em>"sim"</em> às campanhas no ar.</h2>
@@ -469,54 +466,6 @@ footer{background:#040c0a;border-top:1px solid var(--borda)}
       <div class="etapa rev d2"><span class="bola">3</span><h3>Campanhas</h3><p>Criamos e publicamos os anúncios.</p></div>
       <div class="etapa rev d3"><span class="bola">4</span><h3>Otimização</h3><p>Acompanhamos e melhoramos toda semana.</p></div>
     </div>
-  </div>
-</section>
-
-<section class="dark">
-  <div class="wrap rel" id="rel">
-    <div>
-      <p class="olho rev">Transparência</p>
-      <h2 class="rev d1">Todo mês, você vê <em>os números.</em></h2>
-      <p class="lead rev d2">Sem letra miúda: um relatório simples, que mostra quanto foi investido e quantas conversas chegaram no seu WhatsApp.</p>
-    </div>
-    <div class="painel rev d1" aria-label="Como é o relatório mensal">
-      <div class="painel-topo"><b>Relatório do mês</b><span>Vittas.co</span></div>
-      <div class="metricas">
-        <div class="met"><small><i></i>Investido</small><b>Quanto foi gasto</b><p>O valor que foi para os anúncios no mês.</p></div>
-        <div class="met"><small><i></i>Alcance</small><b>Quem viu</b><p>Quantas pessoas da região viram o anúncio.</p></div>
-        <div class="met"><small><i></i>Contatos</small><b>Quem chamou</b><p>Quantas conversas chegaram no WhatsApp.</p></div>
-        <div class="met"><small><i></i>Custo</small><b>Por contato</b><p>Quanto custou cada conversa.</p></div>
-      </div>
-      <div class="barras" aria-hidden="true"><span style="--h:38%"></span><span style="--h:52%"></span><span style="--h:47%"></span><span style="--h:66%"></span><span style="--h:74%"></span><span style="--h:88%"></span></div>
-      <p class="legenda-ex">Ilustração do formato do relatório</p>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <p class="olho rev">Quando quiser crescer mais</p>
-    <h2 class="rev d1">Comece pelo tráfego. <em>Evolua no seu ritmo.</em></h2>
-    <div class="degraus">
-      <article class="degrau ativo rev"><span class="rot">Você começa aqui</span><h3>Gestão de tráfego</h3><p>Anúncios que trazem contatos no WhatsApp todo mês.</p><a href="#contato">Falar sobre tráfego<svg width="18" height="18" aria-hidden="true"><use href="#seta"/></svg></a></article>
-      <article class="degrau rev d1"><span class="rot">Próximo passo</span><h3>Social media</h3><p>Conteúdo e perfil que convencem quem chega pelo anúncio.</p><a href="#contato">Falar sobre social media<svg width="18" height="18" aria-hidden="true"><use href="#seta"/></svg></a></article>
-      <article class="degrau rev d2"><span class="rot">Completo</span><h3>Consultoria comercial</h3><p>Roteiro e treinamento para a sua equipe fechar mais vendas.</p><a href="#contato">Falar sobre consultoria<svg width="18" height="18" aria-hidden="true"><use href="#seta"/></svg></a></article>
-    </div>
-  </div>
-</section>
-
-<section id="achado" style="background:var(--off-2)">
-  <div class="wrap">
-    <p class="olho rev">Para ser encontrado também fora do anúncio</p>
-    <h2 class="rev d1">Quando o cliente procura no Google ou pergunta para a IA, <em>sua empresa aparece?</em></h2>
-    <p class="lead rev d2">O anúncio traz gente enquanto está no ar. Este plano trabalha para a sua empresa ser achada de graça, também na hora em que a pessoa pesquisa no Google ou pergunta no ChatGPT e no Gemini quem é bom na cidade dela.</p>
-    <div class="cards3">
-      <article class="dor rev"><span class="sigla">SEO</span><h3>Ser achado no Google</h3><p><b>O que é:</b> o trabalho para o Google entender o que a sua empresa faz e em quais cidades atende, e mostrar o seu site e a sua ficha quando alguém pesquisa.</p><p><b>Como fazemos:</b> conferimos o seu site e a sua ficha, escolhemos as buscas que o seu cliente faz de verdade e organizamos as páginas e os textos em volta delas.</p><p class="ganho"><b>Você ganha:</b> mais chances de o cliente da sua região encontrar você sem depender só do anúncio.</p></article>
-      <article class="dor rev d1"><span class="sigla">AEO</span><h3>Ser a resposta</h3><p><b>O que é:</b> deixar o seu site pronto para responder a pergunta do cliente de forma direta, no destaque do alto da busca e nas respostas por voz.</p><p><b>Como fazemos:</b> escrevemos as perguntas que os seus clientes mais fazem, com respostas curtas e claras, e marcamos isso no código do site para o Google entender.</p><p class="ganho"><b>Você ganha:</b> mais chances de ser a resposta que o cliente lê primeiro, e menos dúvida na hora de chamar no WhatsApp.</p></article>
-      <article class="dor rev d2"><span class="sigla">GEO</span><h3>Ser citado pelas IAs</h3><p><b>O que é:</b> ajudar ChatGPT, Gemini e a resposta em texto do Google a conhecer e citar a sua empresa quando alguém pergunta quem faz o serviço na região.</p><p><b>Como fazemos:</b> deixamos nome, telefone, cidades e serviços iguais em todos os lugares, cuidamos das avaliações e da ficha do Google e, todo mês, perguntamos às IAs o que elas respondem sobre o seu tipo de negócio.</p><p class="ganho"><b>Você ganha:</b> mais chances de ser lembrado quando o cliente pergunta a uma IA, e um relatório simples mostrando se a sua empresa apareceu ou não.</p></article>
-    </div>
-    <p class="aviso-achado rev">Ninguém controla o Google nem as IAs, e quem prometer o 1º lugar está prometendo o que não pode cumprir. A Vittas trabalha para aumentar as suas chances e mostra todo mês o que mudou, com os números reais.</p>
-    <div class="acoes rev"><a class="btn btn-verde" href="#contato">Quero saber como fica para o meu negócio<svg aria-hidden="true"><use href="#seta"/></svg></a></div>
   </div>
 </section>
 
@@ -570,22 +519,10 @@ footer{background:#040c0a;border-top:1px solid var(--borda)}
       <details><summary>A verba dos anúncios está inclusa no plano?<span class="mais" aria-hidden="true"><svg><use href="#mais"/></svg></span></summary><p>Não. A verba é paga direto à Meta, no cartão da sua empresa, e é você quem define o valor. A Vittas cuida de usar bem cada real.</p></details>
       <details><summary>Vocês cuidam das postagens do meu Instagram?<span class="mais" aria-hidden="true"><svg><use href="#mais"/></svg></span></summary><p>Não neste plano. As postagens fazem parte do serviço de social media, que você pode contratar quando quiser crescer mais.</p></details>
       <details><summary>Preciso produzir fotos e vídeos novos?<span class="mais" aria-hidden="true"><svg><use href="#mais"/></svg></span></summary><p>Não. Usamos o material que a sua empresa já tem.</p></details>
-      <details><summary>Em quais redes os anúncios aparecem?<span class="mais" aria-hidden="true"><svg><use href="#mais"/></svg></span></summary><p>No Instagram e no Facebook, levando a pessoa direto para uma conversa no seu WhatsApp.</p></details>
       <details><summary>Como eu sei se os anúncios estão funcionando?<span class="mais" aria-hidden="true"><svg><use href="#mais"/></svg></span></summary><p>Todo mês você recebe um relatório com o valor investido, as pessoas alcançadas, as conversas que chegaram no WhatsApp e o custo de cada contato.</p></details>
-      <details><summary>Como começa o trabalho?<span class="mais" aria-hidden="true"><svg><use href="#mais"/></svg></span></summary><p>Em quatro passos: alinhamento, configuração, campanhas no ar e otimização toda semana.</p></details>
       <details><summary>Eu já faço anúncio. Ainda preciso disso?<span class="mais" aria-hidden="true"><svg><use href="#mais"/></svg></span></summary><p>Depende do que você quer. O anúncio traz contato enquanto você investe nele. O SEO, o AEO e o GEO ajudam a sua empresa a ser achada sem pagar por clique, mas levam meses para mostrar efeito. Por isso muita gente usa os dois juntos: o anúncio traz conversa agora e esse plano constrói o que fica.</p></details>
       <details><summary>Vocês garantem que vou aparecer em 1º no Google ou no ChatGPT?<span class="mais" aria-hidden="true"><svg><use href="#mais"/></svg></span></summary><p>Não, e desconfie de quem garantir. O Google e as IAs mudam as respostas o tempo todo e nenhuma empresa controla isso. O que a Vittas faz é deixar o seu site, a sua ficha e os seus dados em ordem para aumentar as chances, e mostrar todo mês o que melhorou.</p></details>
-      <details><summary>Em quanto tempo eu vejo resultado no SEO, AEO e GEO?<span class="mais" aria-hidden="true"><svg><use href="#mais"/></svg></span></summary><p>Não existe prazo fixo. Em geral leva alguns meses, porque o Google e as IAs precisam reler e confiar no que foi mudado. Todo mês você recebe um relatório simples para acompanhar o caminho, mesmo antes de o resultado aparecer.</p></details>
-      <details><summary>Preciso ter um site para contratar o plano de SEO, AEO e GEO?<span class="mais" aria-hidden="true"><svg><use href="#mais"/></svg></span></summary><p>Ajuda muito, porque é nele que ficam as respostas e as informações que o Google e as IAs leem. Se você ainda não tem site, a gente conversa sobre o melhor primeiro passo para o seu caso, e a ficha do Google pode ser um bom começo.</p></details>
     </div>
-  </div>
-</section>
-
-<section class="final">
-  <div class="wrap" style="position:relative;z-index:1">
-    <h2 class="rev">Vamos colocar seus anúncios <em style="color:var(--areia)">no ar?</em></h2>
-    <p class="lead rev d1">Chame a Vittas no WhatsApp e comece pelo alinhamento.</p>
-    <div class="acoes rev d2"><a class="btn btn-cobre" href="https://wa.me/5511960128595?text=Ol%C3%A1%2C%20Vittas!%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20os%20an%C3%BAncios." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#zap"/></svg>Chamar a Vittas no WhatsApp</a></div>
   </div>
 </section>
 </main>
@@ -717,26 +654,10 @@ footer{background:#040c0a;border-top:1px solid var(--borda)}
     },
     {
      "@type": "Question",
-     "name": "Em quais redes os anúncios aparecem?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No Instagram e no Facebook, levando a pessoa direto para uma conversa no seu WhatsApp."
-     }
-    },
-    {
-     "@type": "Question",
      "name": "Como eu sei se os anúncios estão funcionando?",
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Todo mês você recebe um relatório com o valor investido, as pessoas alcançadas, as conversas que chegaram no WhatsApp e o custo de cada contato."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Como começa o trabalho?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Em quatro passos: alinhamento, configuração, campanhas no ar e otimização toda semana."
      }
     },
     {
@@ -753,22 +674,6 @@ footer{background:#040c0a;border-top:1px solid var(--borda)}
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Não, e desconfie de quem garantir. O Google e as IAs mudam as respostas o tempo todo e nenhuma empresa controla isso. O que a Vittas faz é deixar o seu site, a sua ficha e os seus dados em ordem para aumentar as chances, e mostrar todo mês o que melhorou."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Em quanto tempo eu vejo resultado no SEO, AEO e GEO?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Não existe prazo fixo. Em geral leva alguns meses, porque o Google e as IAs precisam reler e confiar no que foi mudado. Todo mês você recebe um relatório simples para acompanhar o caminho, mesmo antes de o resultado aparecer."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Preciso ter um site para contratar o plano de SEO, AEO e GEO?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Ajuda muito, porque é nele que ficam as respostas e as informações que o Google e as IAs leem. Se você ainda não tem site, a gente conversa sobre o melhor primeiro passo para o seu caso, e a ficha do Google pode ser um bom começo."
      }
     }
    ]
