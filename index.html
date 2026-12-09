@@ -445,6 +445,14 @@ footer{position:relative;overflow:hidden;padding-top:32px}
 .nf-aviso b{display:block}.nf-aviso .bola{width:32px;height:32px;border-radius:50%;background:var(--zap);display:grid;place-items:center}.nf-aviso .bola svg{width:17px;height:17px;color:#fff}
 @media (max-width:520px){.nf-aviso{right:8px}}
 @media (prefers-reduced-motion:reduce){.metodo::before{transform:none}}
+/* sem arcos: topo limpo, selos em pílulas */
+.hero{min-height:min(78vh,660px);padding-block:76px 64px}
+.hero .selos{margin-top:44px;gap:12px}
+.hero .selos li{padding:10px 18px;border:1px solid var(--borda);border-radius:99px;background:rgba(255,255,255,.03);box-shadow:inset 1px 1px 0 rgba(233,220,199,.12)}
+.hero .selos svg{color:var(--cobre-2)}
+.contato .wrap.moldura{padding-bottom:clamp(36px,6vw,56px)}
+#achado{padding-top:24px}
+@media (max-width:700px){.hero{min-height:0;padding-block:56px 40px}}
 </style>
 </head>
 <body>
@@ -473,7 +481,6 @@ footer{position:relative;overflow:hidden;padding-top:32px}
 <main id="inicio">
 <section class="hero dark">
   <svg class="marca-fundo" viewBox="0 0 64 64" aria-hidden="true"><path d="M15 18l15 30h4l15-30h-8L32 38 23 18z" fill="currentColor"/></svg>
-  <div class="arcos" aria-hidden="true"><svg viewBox="0 0 1200 320" preserveAspectRatio="none"><path d="M0 250C300 215 440 120 600 120s300 95 600 130"/><path d="M130 320C380 290 470 170 600 170s220 120 470 150"/><path d="M330 320C480 300 520 220 600 220s120 80 270 100"/></svg></div>
   <div class="wrap">
     <h1 class="rev">Clientes da sua região chamando <em>no seu WhatsApp.</em></h1>
     <p class="lead rev d1">Anúncios no Instagram e no Facebook para quem mora perto chamar a sua empresa.</p>
@@ -580,7 +587,6 @@ footer{position:relative;overflow:hidden;padding-top:32px}
 
 <section class="dark contato" id="contato">
   <div class="wrap moldura">
-    <div class="arcos" aria-hidden="true"><svg viewBox="0 0 1200 320" preserveAspectRatio="none"><path d="M0 250C300 215 440 120 600 120s300 95 600 130"/><path d="M130 320C380 290 470 170 600 170s220 120 470 150"/></svg></div>
     <div>
       <p class="olho rev">Vamos conversar</p>
       <h2 class="rev d1">Quer anúncios que tragam <em>clientes de verdade?</em></h2>
