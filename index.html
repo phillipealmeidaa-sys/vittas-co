@@ -74,15 +74,15 @@ section{padding-block:clamp(80px,11vw,128px);position:relative}
 /* celular animado */
 .cel{position:relative;margin-inline:auto;width:min(340px,100%)}
 .cel-corpo{background:#0b0f0e;border-radius:44px;padding:12px;box-shadow:0 40px 80px -30px rgba(0,0,0,.7),0 0 0 1px rgba(216,195,165,.2)}
-.cel-tela{background:#efe7dc;border-radius:34px;overflow:hidden;height:560px;display:flex;flex-direction:column}
+.cel-tela{background:#efe7dc;color:#1b2b27;border-radius:34px;overflow:hidden;height:560px;display:flex;flex-direction:column;background-image:radial-gradient(rgba(15,42,36,.06) 1.2px,transparent 1.3px);background-size:18px 18px}
 .cel-topo{background:#0f2a24;color:#fff;padding:18px 18px 14px;display:flex;align-items:center;gap:12px}
-.cel-topo .av{width:40px;height:40px;border-radius:50%;background:var(--areia);color:var(--verde);display:grid;place-items:center;font-weight:600;font-size:14px}
+.cel-topo .av{position:relative;width:44px;height:44px;border-radius:50%;background:linear-gradient(160deg,#f3dcc0,#d8b48a);display:block;flex:none;box-shadow:0 0 0 2px rgba(255,255,255,.25)}.cel-topo .av svg{width:100%;height:100%;display:block;border-radius:50%}.cel-topo .av::after{content:'';position:absolute;right:0;bottom:1px;width:11px;height:11px;border-radius:50%;background:#25d366;box-shadow:0 0 0 2px #0f2a24}.cel-topo small{display:flex;align-items:center;gap:5px}
 .cel-topo b{display:block;font-weight:500;font-size:15px}
 .cel-topo small{font-size:12px;color:rgba(255,255,255,.7)}
 .cel-msgs{flex:1;padding:16px 14px;display:flex;flex-direction:column;gap:10px;font-size:14px;line-height:1.45}
-.tag-anuncio{align-self:center;background:rgba(15,42,36,.08);color:var(--verde-2);font-size:12px;padding:6px 12px;border-radius:999px;display:flex;align-items:center;gap:6px}
-.msg{max-width:82%;padding:9px 12px 18px;border-radius:12px;position:relative;opacity:0;transform:translateY(10px) scale(.98)}
-.msg time{position:absolute;right:10px;bottom:4px;font-size:10.5px;color:rgba(0,0,0,.45)}
+.tag-anuncio{align-self:center;background:#fff4cf;color:#5b4a14;box-shadow:0 1px 1px rgba(0,0,0,.1);font-size:12px;padding:6px 12px;border-radius:999px;display:flex;align-items:center;gap:6px}
+.msg{max-width:82%;color:#1b2b27;box-shadow:0 1px 1px rgba(0,0,0,.12);padding:9px 12px 20px;border-radius:12px;position:relative;opacity:0;transform:translateY(10px) scale(.98)}
+.msg time{position:absolute;right:10px;bottom:4px;font-size:10.5px;color:rgba(0,0,0,.5)}.msg.emp time::after{content:' ✓✓';color:#34b7f1;letter-spacing:-2px;margin-left:3px}.cel-caixa{margin:0 10px 12px;background:#fff;border-radius:999px;padding:10px 16px;font-size:13px;color:#8a9692;display:flex;justify-content:space-between;align-items:center;box-shadow:0 1px 2px rgba(0,0,0,.1)}.cel-caixa i{width:26px;height:26px;border-radius:50%;background:var(--zap);display:grid;place-items:center}.cel-caixa svg{width:14px;height:14px;color:#fff}
 .msg.cli{background:#fff;align-self:flex-start;border-top-left-radius:4px}
 .msg.emp{background:#d9fdd3;align-self:flex-end;border-top-right-radius:4px}
 .digitando{align-self:flex-start;background:#fff;border-radius:12px;padding:12px 14px;display:flex;gap:4px;opacity:0}
@@ -312,7 +312,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--linha-d);padding-top:20
     <div class="cel" id="cel" role="img" aria-label="Exemplo de conversa no WhatsApp que começou por um anúncio no Instagram">
       <div class="cel-corpo">
         <div class="cel-tela">
-          <div class="cel-topo"><span class="av" aria-hidden="true">SE</span><span><b>Sua empresa</b><small>WhatsApp Business</small></span></div>
+          <div class="cel-topo"><span class="av" aria-hidden="true"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="22" fill="#e9cfae"/><path d="M6 44c1-9 8-13 16-13s15 4 16 13z" fill="#0f2a24"/><path d="M17 31l5 5 5-5z" fill="#fff"/><circle cx="22" cy="19" r="8.5" fill="#f6d9bd"/><path d="M12.5 19c0-7 4-11 9.7-11s9.8 4 9.8 11c-2-3-4-5.5-9.8-5.5S14.500 16 12.500 19z" fill="#3a2a20"/><circle cx="18.800" cy="19.500" r="1.100" fill="#3a2a20"/><circle cx="25.200" cy="19.500" r="1.100" fill="#3a2a20"/><path d="M18.500 23c1.200 1.800 5.800 1.800 7 0" fill="none" stroke="#b5524a" stroke-width="1.400" stroke-linecap="round"/><path d="M11.500 20v-1.500M32.500 20v-1.500" stroke="#c98a2b" stroke-width="3" stroke-linecap="round"/><path d="M32.500 22c0 4-3 6.500-7 6.800" fill="none" stroke="#c98a2b" stroke-width="1.300" stroke-linecap="round"/></svg></span><span><b>Sua empresa</b><small>online · WhatsApp Business</small></span></div>
           <div class="cel-msgs">
             <span class="tag-anuncio">Veio de um anúncio no Instagram</span>
             <div class="msg cli m1">Olá! Vi o anúncio de vocês e quero um orçamento.<time>09:14</time></div>
@@ -321,6 +321,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--linha-d);padding-top:20
             <div class="msg cli m3">Vocês atendem aqui no meu bairro?<time>09:16</time></div>
             <div class="msg emp m4">Atendemos sim! Posso passar aí hoje à tarde?<time>09:16</time></div>
           </div>
+          <div class="cel-caixa" aria-hidden="true"><span>Mensagem</span><i><svg><use href="#seta"/></svg></i></div>
         </div>
       </div>
       <div class="notif" aria-hidden="true"><span class="bola"><svg><use href="#zap"/></svg></span><span><b>Nova conversa</b>veio do anúncio</span></div>
