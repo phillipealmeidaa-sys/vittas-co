@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;1,400;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
   --verde:#0f2a24;--verde-2:#1e4a3f;--verde-3:#0a1d18;--verde-4:#163a31;
@@ -285,6 +285,50 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--linha-d);padding-top:20
   .barras span{transform:none}
   .linha-tempo::before{transform:none}
 }
+/* ===== tema escuro no estilo Quirk, com as cores da Vittas ===== */
+:root{--noite:#06110e;--noite-2:#0a1a16;--vidro:rgba(255,255,255,.025);--borda:rgba(216,195,165,.16);--serif:"Inter","Poppins",Arial,sans-serif}
+body{background:var(--noite);color:var(--on)}
+h1,h2,h3{font-weight:400;letter-spacing:-.025em}
+h1 em,h2 em,h3 em{font-style:normal;font-weight:400}
+h2,section h2{color:var(--on);font-size:clamp(30px,4.2vw,48px)}
+h2 em{color:var(--areia)}
+.topo{background:rgba(6,17,14,.82)}
+.topo .btn{background:transparent;border:1px solid rgba(207,138,69,.7);box-shadow:0 0 24px -8px rgba(207,138,69,.8),inset 0 0 16px -10px rgba(207,138,69,.8)}
+.hero{background:radial-gradient(90% 70% at 50% 0%,#1e4a3f 0%,#0c211c 45%,var(--noite) 100%)}
+main>section:not(.hero):not(.faixa){background:var(--noite)!important;color:var(--on)}
+main>section:nth-of-type(even):not(.hero):not(.faixa){background:radial-gradient(70% 60% at 15% 20%,rgba(30,74,63,.35),transparent 70%),var(--noite-2)!important}
+.faixa{background:linear-gradient(90deg,transparent,rgba(184,115,51,.16),transparent);border-block:1px solid var(--borda);color:var(--areia)}
+.faixa span{font-style:normal;font-weight:400;font-size:18px}
+main>section:not(.hero):not(.contato) .wrap>.olho,main>section:not(.hero):not(.contato) .wrap>h2,main>section:not(.hero):not(.contato) .wrap>.lead{text-align:center;margin-inline:auto}
+main>section:not(.hero):not(.contato) .wrap>.olho{display:flex;justify-content:center;width:fit-content}
+main>section:not(.hero) .olho{color:var(--cobre-2)}
+main>section .lead{color:var(--on-mudo)}
+#achado .acoes{justify-content:center}
+.aviso-achado{margin-inline:auto;text-align:center;color:var(--on-mudo)}
+.dor,.degrau,.caixa.nao,.caixa.inc,.passo-f,.painel,.form{background:linear-gradient(180deg,rgba(255,255,255,.045),var(--vidro));border:1px solid var(--borda);border-radius:18px;color:var(--on);box-shadow:inset 1px 1px 0 rgba(233,220,199,.12),0 30px 60px -40px #000}
+.dor:hover,.degrau:hover{border-color:rgba(207,138,69,.6);box-shadow:0 0 40px -14px rgba(207,138,69,.55)}
+.caixa.inc,.degrau.ativo{background:radial-gradient(120% 90% at 0% 0%,rgba(184,115,51,.22),transparent 55%),linear-gradient(180deg,rgba(30,74,63,.55),rgba(30,74,63,.2));border-color:rgba(207,138,69,.55)}
+.dor h3,.degrau h3,.caixa.nao h3,.etapa h3,.met b,.painel-topo b,summary,label,.ok h3,#achado .dor b{color:var(--on)}
+.dor p,.degrau p,.etapa p,.caixa.nao .lista li,.caixa .nota,.met p,.met small,.painel-topo,.legenda-ex,details p,.check,.mini,.ok p{color:var(--on-mudo)}
+.dor .ic{background:linear-gradient(160deg,var(--cobre-2),var(--cobre));color:#fff;box-shadow:0 0 28px -6px rgba(207,138,69,.8)}
+#achado .ganho{border-color:var(--borda)}
+.sigla{color:var(--areia)}
+.degrau .rot{background:rgba(216,195,165,.12);color:var(--areia)}
+.degrau a{color:var(--areia)}
+.etapa{text-align:center}.etapa .bola{margin-inline:auto;background:var(--noite-2);border:1px solid var(--cobre-2);color:var(--areia);box-shadow:0 0 26px -6px rgba(207,138,69,.8);font-style:normal}
+.passo-f .n{font-style:normal}
+.met,.barras{background:rgba(255,255,255,.04);border:1px solid var(--borda)}
+input,select{background:rgba(255,255,255,.05);border-color:var(--borda);color:var(--on)}
+select option{background:var(--noite-2);color:var(--on)}
+input::placeholder{color:rgba(245,241,234,.45)}
+.erro{color:#ffb4a6}
+.btn-verde{background:transparent;border:1px solid rgba(207,138,69,.7);color:var(--on);box-shadow:0 0 28px -8px rgba(207,138,69,.8),inset 0 0 18px -12px rgba(207,138,69,.8)}
+.btn-verde:hover{background:rgba(184,115,51,.18)}
+details,summary .mais{border-color:var(--borda)}
+details[open] summary .mais{background:rgba(216,195,165,.12)}
+summary{font-weight:400;font-size:18px}
+footer{background:#040c0a;border-top:1px solid var(--borda)}
+.notif{top:auto;bottom:-26px;left:-48px}@media (max-width:520px){.notif{left:0}.hero .wrap{padding-bottom:12px}}
 </style>
 </head>
 <body>
