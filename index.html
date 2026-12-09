@@ -410,6 +410,41 @@ footer{position:relative;overflow:hidden}
 @keyframes onda{50%{transform:scale(1.14);stroke:rgba(207,138,69,.7)}}
 .dor .desenho{animation:boia 3.2s ease-in-out infinite}
 @media (prefers-reduced-motion:reduce){.desenho,.desenho *{animation:none!important}}
+/* método */
+.metodo{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:56px}
+.metodo::before{content:"";position:absolute;left:0;right:0;top:-18px;height:2px;background:linear-gradient(90deg,transparent,var(--cobre-2) 12%,var(--cobre-2) 88%,transparent);box-shadow:0 0 14px var(--cobre-2);transform-origin:left;transform:scaleX(var(--prog,0));transition:transform 1.8s cubic-bezier(.2,.8,.2,1)}
+.m-card{position:relative;overflow:hidden;padding:28px 22px 24px;border:1px solid var(--borda);border-radius:20px;background:linear-gradient(180deg,rgba(30,74,63,.34),rgba(255,255,255,.012) 60%);box-shadow:inset 1px 1px 0 rgba(233,220,199,.13);transition:border-color .3s,box-shadow .3s}
+.m-card:hover{border-color:rgba(207,138,69,.65);box-shadow:0 0 40px -14px rgba(207,138,69,.6)}
+.m-ic{width:52px;height:52px;border-radius:15px;display:grid;place-items:center;background:linear-gradient(160deg,var(--cobre-2),var(--cobre));box-shadow:0 0 30px -6px var(--cobre-2)}
+.m-ic svg{width:26px;height:26px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.m-num{position:absolute;right:16px;top:8px;font:500 62px/1 "Inter",sans-serif;color:var(--areia);opacity:.1}
+.m-card h3{font-size:23px;color:var(--on);margin:22px 0 8px}
+.m-card p{margin:0;color:var(--on-mudo);font-size:14.5px;min-height:4.8em}
+.m-card ul{list-style:none;margin:16px 0 0;padding:16px 0 0;border-top:1px solid var(--borda);display:grid;gap:10px;font-size:13.5px}
+.m-card li{display:flex;gap:9px;align-items:flex-start}.m-card li svg{width:17px;height:17px;flex:none;margin-top:2px;color:var(--cobre-2)}
+@media (max-width:980px){.metodo{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.metodo{grid-template-columns:minmax(0,1fr);margin-top:40px}.m-card p{min-height:0}}
+/* sites */
+.sites{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(32px,6vw,72px);align-items:center}
+@media (max-width:920px){.sites{grid-template-columns:minmax(0,1fr)}}
+.sites .lista{margin-top:26px}.sites .lista svg{color:var(--cobre-2)}
+.nav-falso{position:relative;border:1px solid var(--borda);border-radius:18px;background:#0a1a16;box-shadow:0 0 70px -30px var(--cobre-2),0 40px 70px -40px #000}
+.nf-topo{display:flex;align-items:center;gap:7px;padding:12px 16px;border-bottom:1px solid var(--borda)}
+.nf-topo i{width:9px;height:9px;border-radius:50%;background:rgba(216,195,165,.3)}
+.nf-topo span{margin-left:12px;font-size:12px;color:var(--on-mudo);background:rgba(255,255,255,.05);border-radius:99px;padding:4px 14px}
+.nf-corpo{padding:22px 26px 28px;text-align:center}
+.nf-menu{display:flex;gap:10px;align-items:center;justify-content:flex-end;margin-bottom:30px}
+.nf-menu b{width:56px;height:10px;border-radius:9px;background:var(--cobre-2);margin-right:auto}.nf-menu em{width:34px;height:6px;border-radius:9px;background:rgba(216,195,165,.25)}
+.nf-titulo{height:17px;width:70%;margin:0 auto 10px;border-radius:9px;background:var(--areia-2)}.nf-titulo.curto{width:48%;background:var(--areia);opacity:.65}
+.nf-texto{height:7px;width:58%;margin:16px auto 0;border-radius:9px;background:rgba(216,195,165,.25)}
+.nf-botao{display:inline-block;margin-top:22px;padding:10px 22px;border-radius:99px;background:var(--zap);color:#06210f;font-size:13px;font-weight:600;animation:pulso 2.4s infinite}
+.nf-blocos{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:30px}
+.nf-blocos div{height:74px;border-radius:12px;border:1px solid var(--borda);background:linear-gradient(160deg,rgba(207,138,69,.2),rgba(255,255,255,.02));animation:boia 3.4s ease-in-out infinite}
+.nf-blocos div:nth-child(2){animation-delay:.4s}.nf-blocos div:nth-child(3){animation-delay:.8s}
+.nf-aviso{position:absolute;right:-14px;bottom:-22px;background:#fff;color:#1b2b27;border-radius:14px;padding:11px 15px;display:flex;gap:10px;align-items:center;font-size:13px;box-shadow:0 18px 40px -18px #000;animation:boia 4s ease-in-out infinite}
+.nf-aviso b{display:block}.nf-aviso .bola{width:32px;height:32px;border-radius:50%;background:var(--zap);display:grid;place-items:center}.nf-aviso .bola svg{width:17px;height:17px;color:#fff}
+@media (max-width:520px){.nf-aviso{right:8px}}
+@media (prefers-reduced-motion:reduce){.metodo::before{transform:none}}
 </style>
 </head>
 <body>
@@ -427,7 +462,8 @@ footer{position:relative;overflow:hidden}
     <nav aria-label="Principal">
       <a href="#achado">Serviços</a>
       <a href="#plano">O que está incluso</a>
-      <a href="#como">Como funciona</a>
+      <a href="#como">Método</a>
+      <a href="#sites">Sites</a>
       <a href="#duvidas">Dúvidas</a>
       <a class="btn btn-cobre" href="#contato"><svg aria-hidden="true"><use href="#zap"/></svg><span class="so-pc">Falar com a Vittas</span><span class="so-cel">WhatsApp</span></a>
     </nav>
@@ -506,14 +542,38 @@ footer{position:relative;overflow:hidden}
 
 <section id="como">
   <div class="wrap">
-    <p class="olho rev">Como funciona</p>
-    <h2 class="rev d1">Do <em>"sim"</em> às campanhas no ar.</h2>
-    <div class="vertical" id="linha">
-      <div class="etapa rev"><span class="bola">1</span><h3>Alinhamento</h3><p>Entendemos o seu negócio, o seu público e a sua região.</p></div>
-      <div class="etapa rev d1"><span class="bola">2</span><h3>Configuração</h3><p>Organizamos a conta de anúncios e o seu WhatsApp.</p></div>
-      <div class="etapa rev d2"><span class="bola">3</span><h3>Campanhas</h3><p>Criamos e publicamos os anúncios.</p></div>
-      <div class="etapa rev d3"><span class="bola">4</span><h3>Otimização</h3><p>Acompanhamos e melhoramos toda semana.</p></div>
-      <span class="fim" aria-hidden="true"><svg class="marca-fim" viewBox="0 0 64 64" aria-hidden="true"><path d="M15 18l15 30h4l15-30h-8L32 38 23 18z" fill="currentColor"/></svg></span>
+    <p class="olho rev">O nosso método</p>
+    <h2 class="rev d1">Método Vittas: <em>da busca à conversa.</em></h2>
+    <p class="lead rev d2">Quatro etapas, na ordem certa, para o cliente da sua região achar você e chamar no WhatsApp.</p>
+    <div class="metodo" id="linha">
+      <article class="m-card rev"><span class="m-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></span><span class="m-num">01</span><h3>Diagnóstico</h3><p>Antes de gastar um real, a gente entende o seu negócio.</p><ul><li><svg aria-hidden="true"><use href="#ok"/></svg>O que você vende e para quem</li><li><svg aria-hidden="true"><use href="#ok"/></svg>Os bairros e cidades que atende</li><li><svg aria-hidden="true"><use href="#ok"/></svg>O que os seus concorrentes anunciam</li></ul></article>
+      <article class="m-card rev d1"><span class="m-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 3 8l9 5 9-5zM3 13l9 5 9-5M3 17.5l9 5 9-5"/></svg></span><span class="m-num">02</span><h3>Estrutura</h3><p>A casa arrumada para receber o cliente.</p><ul><li><svg aria-hidden="true"><use href="#ok"/></svg>Site ou página com botão de WhatsApp</li><li><svg aria-hidden="true"><use href="#ok"/></svg>Conta de anúncios organizada</li><li><svg aria-hidden="true"><use href="#ok"/></svg>WhatsApp pronto para atender</li></ul></article>
+      <article class="m-card rev d2"><span class="m-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12 21 3"/></svg></span><span class="m-num">03</span><h3>Atração</h3><p>Seu negócio aparecendo para quem mora perto.</p><ul><li><svg aria-hidden="true"><use href="#ok"/></svg>Anúncios no Instagram e no Facebook</li><li><svg aria-hidden="true"><use href="#ok"/></svg>Textos feitos para a pessoa chamar</li><li><svg aria-hidden="true"><use href="#ok"/></svg>SEO, AEO e GEO para ir além do anúncio</li></ul></article>
+      <article class="m-card rev d3"><span class="m-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></span><span class="m-num">04</span><h3>Evolução</h3><p>O que funciona cresce, o que não funciona sai.</p><ul><li><svg aria-hidden="true"><use href="#ok"/></svg>Ajuste toda semana</li><li><svg aria-hidden="true"><use href="#ok"/></svg>Relatório todo mês</li><li><svg aria-hidden="true"><use href="#ok"/></svg>Próximo passo combinado com você</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<section id="sites">
+  <div class="wrap">
+    <div class="sites">
+      <div>
+        <p class="olho rev">Criação de sites</p>
+        <h2 class="rev d1">Um site que faz a pessoa <em>chamar você.</em></h2>
+        <p class="lead rev d2">O anúncio leva o cliente até a porta. O site mostra por que ele deve escolher você.</p>
+        <ul class="lista rev d2"><li><svg aria-hidden="true"><use href="#ok"/></svg>Feito para abrir bem no celular</li><li><svg aria-hidden="true"><use href="#ok"/></svg>Botão de WhatsApp sempre à mão</li><li><svg aria-hidden="true"><use href="#ok"/></svg>Preparado para o Google e para as IAs</li><li><svg aria-hidden="true"><use href="#ok"/></svg>No seu endereço próprio, com a sua marca</li></ul>
+        <div class="acoes rev d3"><a class="btn btn-cobre" href="#contato">Quero um site assim<svg aria-hidden="true"><use href="#seta"/></svg></a></div>
+      </div>
+      <div class="nav-falso rev d1" aria-hidden="true">
+        <div class="nf-topo"><i></i><i></i><i></i><span>suaempresa.com.br</span></div>
+        <div class="nf-corpo">
+          <div class="nf-menu"><b></b><em></em><em></em><em></em></div>
+          <div class="nf-titulo"></div><div class="nf-titulo curto"></div><div class="nf-texto"></div>
+          <div class="nf-botao">Chamar no WhatsApp</div>
+          <div class="nf-blocos"><div></div><div></div><div></div></div>
+        </div>
+        <div class="nf-aviso"><span class="bola"><svg><use href="#zap"/></svg></span><span><b>Novo contato</b>veio do site</span></div>
+      </div>
     </div>
   </div>
 </section>
@@ -673,7 +733,8 @@ footer{position:relative;overflow:hidden}
     "Anúncios no Facebook",
     "Anúncios que levam para o WhatsApp",
     "Marketing para negócios locais",
-    "SEO, AEO e GEO"
+    "SEO, AEO e GEO",
+    "Criação de sites"
    ]
   },
   {
